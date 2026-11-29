@@ -29,7 +29,7 @@ export default function Hero() {
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-amber-500/30 backdrop-blur-md mb-8 hover:border-amber-400/50 transition-colors">
           <Sparkles className="w-4 h-4 text-amber-400 animate-pulse" />
           <span className="text-xs sm:text-sm font-medium tracking-wide text-amber-200">
-            Next-Gen AI Creative Studio &amp; Learning Architect
+            A CREATIVE & DIGITAL EXPERIENCES COMPANY
           </span>
         </div>
 

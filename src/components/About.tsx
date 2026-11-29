@@ -38,19 +38,17 @@ export default function About() {
             </div>
 
             <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-              Where High-End Artistry Meets{' '}
+              We Create With Purpose.
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600">
-                Cognitive Intelligence
+                We Communicate With Creativity.
               </span>
             </h2>
 
             <p className="mt-6 text-base sm:text-lg text-neutral-300 leading-relaxed font-normal">
-              Brownsberg was founded on a singular conviction: artificial intelligence does not replace human ingenuity — it unlocks its highest dimension. We bridge the world of top-tier cinematic production with modern cognitive learning science.
+              An independent creative and digital content solutions company helping organisations communicate, educate and engage through meaningful experiences.
             </p>
 
-            <p className="mt-4 text-base sm:text-lg text-neutral-400 leading-relaxed font-normal">
-              Whether conceptualizing emotional brand documentaries, launching viral multi-variant ad campaigns, or architecting enterprise-scale training curricula, our multidisciplinary team orchestrates state-of-the-art generative pipelines to deliver unmatched quality at 10x traditional speed.
-            </p>
+
 
             {/* Core Values / Pillars Grid */}
             <div className="mt-10 grid grid-cols-1 sm:grid-cols-2 gap-6 pt-8 border-t border-white/10">

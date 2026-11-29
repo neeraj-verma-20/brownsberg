@@ -19,14 +19,12 @@ export default function Contact() {
               </div>
 
               <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white leading-tight">
-                Let&apos;s Build Something{' '}
-                <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600">
-                  Extraordinary
-                </span>
+                Let&apos;s Create Something Meaningful.
+
               </h2>
 
               <p className="mt-4 text-base sm:text-lg text-neutral-400 leading-relaxed font-normal">
-                Whether you need a high-concept AI brand film, a high-converting ad blitz, or an enterprise-grade learning curriculum, we are ready to bring your vision to life.
+                Have a project in mind? Looking for a creative partner? Need support with learning, video production or awareness communication? We would love to hear from you.
               </p>
 
               {/* Direct Info List */}
