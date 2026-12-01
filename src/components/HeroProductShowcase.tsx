@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useCallback } from 'react';
-import { Play, X, ArrowRight, Film, Sparkles, AlertCircle, RotateCcw } from 'lucide-react';
+import { Play, X, AlertCircle, RotateCcw } from 'lucide-react';
 
 export interface ProductShowcase {
   id: string;
@@ -93,24 +93,24 @@ export default function HeroProductShowcase() {
       {/* Subtle Showcase Header / Section Divider */}
       <div className="flex flex-col sm:flex-row items-center justify-between gap-3 mb-6 sm:mb-8 px-1">
         <div className="flex items-center gap-2.5">
-          <div className="flex items-center justify-center w-6 h-6 rounded-md bg-amber-400/10 border border-amber-500/30">
+          {/* <div className="flex items-center justify-center w-6 h-6 rounded-md bg-amber-400/10 border border-amber-500/30">
             <Film className="w-3.5 h-3.5 text-amber-400" />
-          </div>
-          <span className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-amber-200/90">
+          </div> */}
+          {/* <span className="text-xs sm:text-sm font-semibold uppercase tracking-wider text-amber-200/90">
             Client Product Showcase
-          </span>
-          <span className="inline-block w-1 h-1 rounded-full bg-amber-400" />
-          <span className="text-xs text-neutral-400 hidden md:inline">
+          </span> */}
+          {/* <span className="inline-block w-1 h-1 rounded-full bg-amber-400" /> */}
+          {/* <span className="text-xs text-neutral-400 hidden md:inline">
             Interactive Video Previews
-          </span>
+          </span> */}
         </div>
 
-        <div className="flex items-center gap-2 text-[11px] sm:text-xs text-neutral-400 font-medium">
+        {/* <div className="flex items-center gap-2 text-[11px] sm:text-xs text-neutral-400 font-medium">
           <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/5 border border-white/10">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
             Ready for Video Drop-In
           </span>
-        </div>
+        </div> */}
       </div>
 
       {/* Modern Cinematic 2-Column Grid */}
@@ -272,8 +272,8 @@ function ShowcaseCard({ product, index, onPlay }: ShowcaseCardProps) {
       aria-label={`Play preview for ${product.title}`}
       className="group relative flex flex-col rounded-2xl sm:rounded-3xl overflow-hidden border border-white/10 hover:border-amber-400/50 bg-[#0E1017] transition-all duration-500 shadow-xl shadow-black/60 hover:shadow-[0_16px_40px_-10px_rgba(245,158,11,0.25)] hover:-translate-y-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 cursor-pointer text-left"
     >
-      {/* Aspect Ratio Container for Poster Thumbnail */}
-      <div className="relative w-full aspect-[16/10] overflow-hidden bg-[#0A0C10]">
+      {/* 16:9 Poster Thumbnail */}
+      <div className="relative w-full aspect-video overflow-hidden bg-[#0A0C10]">
         {/* Poster Image */}
         <img
           src={imageError ? fallbackPoster : product.posterUrl}
@@ -284,71 +284,24 @@ function ShowcaseCard({ product, index, onPlay }: ShowcaseCardProps) {
           className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         />
 
-        {/* Ambient Overlay Gradients */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#0E1017] via-[#0E1017]/40 to-black/30 group-hover:via-[#0E1017]/25 transition-colors duration-500" />
-        <div className="absolute inset-0 bg-radial from-amber-500/10 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
+        {/* Subtle dark scrim so play button always reads clearly */}
+        <div className="absolute inset-0 bg-black/30 group-hover:bg-black/20 transition-colors duration-500" />
 
-        {/* Top Badges Bar */}
-        <div className="absolute top-4 inset-x-4 sm:top-5 sm:inset-x-5 flex items-center justify-between pointer-events-none z-10">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/70 border border-white/15 backdrop-blur-md text-amber-300 text-xs font-semibold shadow-md">
-            <span className="w-1.5 h-1.5 rounded-full bg-amber-400 animate-pulse" />
-            <span>{product.category}</span>
-          </div>
-
-          <div className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-black/70 border border-white/10 backdrop-blur-md text-neutral-300 text-[11px] font-mono shadow-md">
-            <span>{product.duration}</span>
-            <span className="text-neutral-500">•</span>
-            <span className="text-amber-400 font-semibold">{product.quality}</span>
-          </div>
-        </div>
-
-        {/* Center Interactive Play Button */}
+        {/* Centered Play Button */}
         <div className="absolute inset-0 flex items-center justify-center z-10">
           <div className="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-black/60 backdrop-blur-md border border-amber-500/40 text-amber-400 group-hover:scale-110 group-hover:bg-amber-400 group-hover:text-black group-hover:border-amber-400 shadow-xl shadow-black/80 group-hover:shadow-amber-500/40 transition-all duration-300">
             <Play className="w-6 h-6 sm:w-7 sm:h-7 ml-0.5 fill-current" />
-            {/* Subtle Expanding Ripple Ring on Hover */}
+            {/* Ripple ring on hover */}
             <span className="absolute inset-0 rounded-full border border-amber-400/0 group-hover:border-amber-400/40 group-hover:scale-125 transition-all duration-500 pointer-events-none" />
           </div>
         </div>
       </div>
 
-      {/* Bottom Content Area */}
-      <div className="relative p-5 sm:p-6 flex flex-col justify-between flex-grow bg-gradient-to-b from-[#0E1017] to-[#0A0C10] border-t border-white/5">
-        <div>
-          {/* Client & Category Sub-label */}
-          <div className="flex items-center justify-between text-xs mb-1.5">
-            <span className="font-semibold text-amber-400 uppercase tracking-wider text-[11px]">
-              {product.client}
-            </span>
-            {product.highlightPill && (
-              <span className="inline-flex items-center gap-1 text-[10px] uppercase font-bold tracking-wider text-amber-300/80 bg-amber-500/10 px-2 py-0.5 rounded-full border border-amber-500/20">
-                <Sparkles className="w-2.5 h-2.5 text-amber-400" />
-                {product.highlightPill}
-              </span>
-            )}
-          </div>
-
-          {/* Editable Product Title */}
-          <h3 className="text-lg sm:text-xl md:text-2xl font-extrabold text-white group-hover:text-amber-200 transition-colors tracking-tight leading-snug">
-            {product.title}
-          </h3>
-
-          {/* Description */}
-          <p className="mt-2 text-xs sm:text-sm text-neutral-300 line-clamp-2 leading-relaxed font-normal">
-            {product.description}
-          </p>
-        </div>
-
-        {/* Card Action Link */}
-        <div className="mt-4 pt-3.5 border-t border-white/5 flex items-center justify-between text-xs">
-          <span className="font-medium text-amber-400 group-hover:text-amber-300 flex items-center gap-1.5 transition-colors">
-            <span>Play Client Showcase</span>
-            <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
-          </span>
-          <span className="text-[11px] font-mono text-neutral-400">
-            {product.videoUrl}
-          </span>
-        </div>
+      {/* Title */}
+      <div className="px-5 py-4 sm:px-6 sm:py-5">
+        <h3 className="text-base sm:text-lg font-bold text-white group-hover:text-amber-200 transition-colors tracking-tight leading-snug">
+          {product.title}
+        </h3>
       </div>
     </div>
   );
