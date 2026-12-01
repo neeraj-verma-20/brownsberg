@@ -67,14 +67,14 @@ export default function Contact() {
               </div>
 
               {/* Client Promise Box */}
-              <div className="mt-10 p-5 rounded-xl bg-gradient-to-r from-amber-500/10 to-transparent border-l-2 border-amber-400">
+              {/* <div className="mt-10 p-5 rounded-xl bg-gradient-to-r from-amber-500/10 to-transparent border-l-2 border-amber-400">
                 <div className="flex gap-3">
                   <MessageSquareQuote className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
                   <p className="text-xs sm:text-sm text-neutral-300 leading-relaxed italic">
                     &ldquo;Every Brownsberg engagement begins with an exploratory creative or pedagogical consultation to identify exact deliverables, timelines, and measurable goals.&rdquo;
                   </p>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
 
