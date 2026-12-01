@@ -47,13 +47,13 @@ export const GOOGLE_FORMS_CONFIG: GoogleFormsConfig = {
 };
 
 export const SERVICE_OPTIONS = [
-  "Telling Stories with AI",
-  "Ads with AI",
-  "Learning with AI",
-  "Instructional Design & Learning Strategy",
-  "Content Digitization",
-  "Training Courses",
-  "Custom Enterprise AI Content & Training",
+  "Digital Learning & eLearning",
+  "Animation & Video Production",
+  "Creative & Graphic Design",
+  "AI-Powered Creative Solutions",
+  "Gamification & Interactive Experiences",
+  "Multiple Services",
+  "Other",
 ] as const;
 
 export type ServiceOption = (typeof SERVICE_OPTIONS)[number];

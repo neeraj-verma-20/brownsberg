@@ -16,25 +16,25 @@ interface StatItem {
 
 const STATS: StatItem[] = [
   {
-    icon: Users,
-    target: 200,
-    suffix: '+',
-    label: 'Happy Clients',
-    ariaValue: '200 plus happy clients',
+    icon: Award,
+    target: 5,
+    suffix: '',
+    label: 'Service Pillars',
+    ariaValue: 'Five service pillars',
   },
   {
-    icon: Award,
-    target: 19,
+    icon: Users,
+    target: 7,
     suffix: '',
-    label: 'Years of Experience',
-    ariaValue: '19 years of experience',
+    label: 'Industries We Serve',
+    ariaValue: 'Seven industries served',
   },
   {
     icon: Presentation,
-    target: 4500,
-    suffix: '+',
-    label: 'Courses Created',
-    ariaValue: '4500 plus courses created',
+    target: 6,
+    suffix: '',
+    label: 'Flexible Engagement Models',
+    ariaValue: 'Six flexible engagement models',
   },
 ];
 

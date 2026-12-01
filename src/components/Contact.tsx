@@ -59,16 +59,16 @@ export default function Contact() {
                   </div>
                   <div>
                     <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block">
-                      Instagram
+                      LinkedIn
                     </span>
 
                     <a
-                      href="https://www.instagram.com/yourusername/"
+                      href="https://www.linkedin.com/"
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm sm:text-base font-medium text-white hover:text-pink-500 transition-colors"
+                      className="text-sm sm:text-base font-medium text-white hover:text-amber-400 transition-colors"
                     >
-                      @brownsberg
+                      Brownsberg
                     </a>
                   </div>
                 </div>

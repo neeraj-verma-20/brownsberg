@@ -7,10 +7,10 @@ import { Menu, X, ArrowRight } from 'lucide-react';
 
 const NAV_ITEMS = [
   { label: 'Home', href: '#hero' },
-  { label: 'What We Do', href: '#what-we-do' },
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Who We Work With', href: '#what-we-do' },
+  { label: 'Our Services', href: '#solutions' },
+  { label: 'About Us', href: '#about' },
+  { label: 'Contact Us', href: '#contact' },
 ];
 
 export default function Navbar() {
@@ -95,7 +95,7 @@ export default function Navbar() {
               onClick={(e) => handleNavClick(e, '#contact')}
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold text-black bg-gradient-to-r from-amber-400 via-amber-500 to-amber-400 bg-[length:200%_auto] hover:bg-right hover:shadow-lg hover:shadow-amber-500/25 transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0"
             >
-              <span>Let&apos;s Talk</span>
+              <span>Start a Conversation</span>
               <ArrowRight className="w-4 h-4" />
             </a>
           </div>
@@ -136,7 +136,7 @@ export default function Navbar() {
               onClick={(e) => handleNavClick(e, '#contact')}
               className="w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-base font-semibold text-black bg-gradient-to-r from-amber-400 to-amber-500 hover:from-amber-300 hover:to-amber-400 shadow-md shadow-amber-500/20 transition-all"
             >
-              <span>Let&apos;s Talk</span>
+              <span>Start a Conversation</span>
               <ArrowRight className="w-4 h-4" />
             </a>
           </div>

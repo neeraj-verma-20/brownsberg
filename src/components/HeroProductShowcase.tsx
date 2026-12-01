@@ -20,29 +20,29 @@ export interface ProductShowcase {
 export const SHOWCASE_PRODUCTS: ProductShowcase[] = [
   {
     id: 'product-1',
-    title: 'Aura // Autonomous Brand Film',
-    client: 'Aura Luxury Studio',
-    category: 'Cinematic AI Narrative',
+    title: 'Animation & Video Production',
+    client: 'Brownsberg',
+    category: 'Showcase',
     duration: '01:45',
-    quality: '4K HDR',
+    quality: '4K',
     description:
-      'Auteur-grade script-to-screen AI visual synthesis featuring hyper-realistic character continuity, dramatic volumetric lighting, and world-building.',
+      'We bring stories, products, ideas and concepts to life through powerful visual storytelling.',
     posterUrl: '/images/product-1-poster.webp',
     videoUrl: '/videos/product-1.mp4',
-    highlightPill: 'Featured Production',
+    highlightPill: 'Featured Showcase',
   },
   {
     id: 'product-2',
-    title: 'Lumina XR // Commercial Campaign',
-    client: 'Lumina Spatial Hardware',
-    category: 'High-Impact AI Commercial',
+    title: 'Digital Learning & eLearning',
+    client: 'Brownsberg',
+    category: 'Showcase',
     duration: '00:45',
-    quality: '60 FPS',
+    quality: '4K',
     description:
-      'Multi-variant commercial spot crafted with photorealistic liquid chrome motion, sleek obsidian geometry, and high-conversion product reveal hooks.',
+      'We design engaging learning experiences that make knowledge accessible, practical and memorable.',
     posterUrl: '/images/product-2-poster.webp',
     videoUrl: '/videos/product-2.mp4',
-    highlightPill: 'Product Launch',
+    highlightPill: 'Learning Showcase',
   },
 ];
 

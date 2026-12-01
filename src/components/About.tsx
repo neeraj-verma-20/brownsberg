@@ -5,23 +5,23 @@ import { Sparkles, ShieldCheck, Zap, Award, Target } from 'lucide-react';
 const PILLARS = [
   {
     icon: Award,
-    title: 'Auteur Directorial Vision',
-    description: 'AI generates possibilities; human directors craft soul, emotion, and cinematic cadence.',
+    title: 'A Multidisciplinary Team Approach',
+    description: 'Learning, creative and production expertise working together.',
   },
   {
     icon: Target,
-    title: 'Cognitive Science Grounded',
-    description: 'Every learning module is built upon proven adult learning and memory retention principles.',
+    title: 'Audience-First Thinking',
+    description: 'Content designed around the people who will experience it.',
   },
   {
     icon: Zap,
-    title: '10x Production Agility',
-    description: 'Accelerate turnaround from quarterly roadmaps down to days with bespoke AI pipelines.',
+    title: 'Creativity with Purpose',
+    description: 'Every visual, interaction and narrative serves a clear objective.',
   },
   {
     icon: ShieldCheck,
-    title: 'Enterprise IP & Confidentiality',
-    description: 'Commercial clearances, private models, and strict enterprise security standards.',
+    title: 'End-to-End Execution',
+    description: 'From initial concept and scripting to production and final delivery.',
   },
 ];
 
@@ -45,7 +45,7 @@ export default function About() {
             </h2>
 
             <p className="mt-6 text-base sm:text-lg text-neutral-300 leading-relaxed font-normal">
-              An independent creative and digital content solutions company helping organisations communicate, educate and engage through meaningful experiences.
+              Brownsberg is a creative and digital content solutions company focused on helping organisations communicate, educate and engage their audiences through meaningful experiences. We bring together expertise in instructional design, digital learning, creative communication, animation, video production, graphic design and emerging technologies.
             </p>
 
 
@@ -78,7 +78,7 @@ export default function About() {
               <div className="relative h-96 sm:h-[480px] w-full overflow-hidden">
                 <Image
                   src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1000&auto=format&fit=crop"
-                  alt="Brownsberg AI Creative & Learning Studio"
+                  alt="Brownsberg Creative & Learning Studio"
                   fill
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover object-center group-hover:scale-105 transition-transform duration-700 opacity-80"
@@ -92,10 +92,10 @@ export default function About() {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="text-xs uppercase tracking-widest text-amber-400 font-semibold">
-                      Creative &bull; Learning &bull; AI
+                      Learning &bull; Creativity &bull; Communication &bull; Impact
                     </p>
                     <p className="text-base font-bold text-white mt-1">
-                      Crafting the future of human capability
+                      Creating Experiences. Inspiring Change.
                     </p>
                   </div>
                   <div className="flex -space-x-2">

@@ -14,60 +14,61 @@ interface ServiceItem {
 const SERVICES: ServiceItem[] = [
   {
     icon: Film,
-    badge: 'Cinematic Storytelling',
-    title: 'Telling Stories with AI',
+    badge: 'Corporate',
+    title: 'Corporate Organisations',
     description:
-      'We merge auteur-grade cinematic direction with breakthrough generative AI video models. From world-building and character consistency to emotional brand films, we bring high-concept narratives to life at unprecedented scale.',
+      'Looking for employee learning, business communication, creative production, product videos, training solutions and engaging digital content.',
     deliverables: [
-      'Script-to-Screen Visual Synthesis',
-      'Hyper-Realistic Character & Scene Continuity',
-      'Cinematic Brand Documentaries & Fiction',
-      'AI-Assisted Direction & Soundscapes',
+      'Employee development',
+      'Compliance training',
+      'Product education',
+      'Corporate storytelling',
     ],
     gradient: 'from-amber-500/20 via-amber-500/5 to-transparent',
     glowClass: 'group-hover:border-amber-500/40',
   },
   {
     icon: Zap,
-    badge: 'High-Impact Performance',
-    title: 'Ads with AI',
+    badge: 'Non-Profit',
+    title: 'Non-Profit Organisations',
     description:
-      'Supercharge your marketing pipeline with high-converting, visually arresting commercials. We rapidly produce multi-variant creative assets optimized for YouTube, TikTok, Meta, and broadcast television.',
+      'Looking for awareness campaigns, educational content, community training, social impact communication, capacity building and accessible learning resources.',
     deliverables: [
-      'Rapid Multi-Variant Creative Testing',
-      'Multi-Format Deliverables (9:16, 16:9, 1:1, 4:5)',
-      'Photorealistic Product Visual Effects & Motion',
-      'High-Conversion Hooks & Emotional Angles',
+      'Awareness campaigns',
+      'Educational initiatives',
+      'Community engagement',
+      'Capacity building',
+      'Social impact communication',
     ],
     gradient: 'from-amber-400/20 via-amber-400/5 to-transparent',
     glowClass: 'group-hover:border-amber-400/40',
   },
   {
     icon: Brain,
-    badge: 'Next-Gen Education',
-    title: 'Learning with AI',
+    badge: 'Education',
+    title: 'Educational Institutions',
     description:
-      'Transform complex knowledge into addictive, learner-centric experiences. We build synthetic AI tutors, interactive scenario simulators, and responsive micro-learning modules that maximize information retention.',
+      'Digital education, interactive learning content, teacher training and curriculum support for schools, colleges and education providers.',
     deliverables: [
-      'Synthetic AI Facilitators & Voice Avatars',
-      'Branching Scenario-Based Decision Labs',
-      'Adaptive Micro-Learning Pathways',
-      'Interactive Retention & Skill Checkpoints',
+      'Digital curriculum',
+      'Teacher training',
+      'Educational animation',
+      'Interactive learning',
     ],
     gradient: 'from-amber-600/20 via-amber-600/5 to-transparent',
     glowClass: 'group-hover:border-amber-600/40',
   },
   {
     icon: Palette,
-    badge: 'Creative Design',
-    title: 'Design with AI',
+    badge: 'Development',
+    title: 'Development Organisations',
     description:
-      'Fuse strategic brand thinking with AI-accelerated design execution. From scalable visual identity systems to campaign-ready assets, we craft cohesive creative that communicates with clarity and converts with purpose.',
+      'Knowledge dissemination, public awareness, training resources and communication for development initiatives.',
     deliverables: [
-      'Brand Identity & Visual System Design',
-      'AI-Generated Concept Art & Moodboards',
-      'Campaign Assets Across Print & Digital',
-      'Design Systems, Style Guides & Templates',
+      'Development communication',
+      'Educational media',
+      'Training resources',
+      'Knowledge dissemination',
     ],
     gradient: 'from-amber-500/20 via-amber-500/5 to-transparent',
     glowClass: 'group-hover:border-amber-500/40',
@@ -85,13 +86,13 @@ export default function WhatWeDo() {
         <div className="text-center max-w-3xl mx-auto mb-16 sm:mb-20">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold uppercase tracking-widest text-amber-400 mb-4">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Core Capabilities</span>
+            <span>Our Audiences</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
-            What We Do
+            Who We Work With
           </h2>
           <p className="mt-4 text-base sm:text-lg text-neutral-400 leading-relaxed">
-            Harnessing state-of-the-art artificial intelligence to conceive, produce, and deploy premium creative content and dynamic educational experiences.
+            Different missions. Different audiences. One creative partner.
           </p>
         </div>
 

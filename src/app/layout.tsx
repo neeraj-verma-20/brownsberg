@@ -9,18 +9,18 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'BROWNSBERG | AI-Powered Creative Content & Learning Solutions',
+  title: 'Brownsberg | Creative & Digital Content Solutions Company',
   description:
-    'Brownsberg creates cinematic AI-powered videos, high-impact creative ad campaigns, and enterprise digital learning and training solutions.',
+    'Brownsberg is a creative and digital content solutions company that helps organisations communicate ideas, build knowledge, engage audiences and create meaningful experiences.',
   keywords: [
-    'AI video production',
-    'AI storytelling',
-    'AI commercials',
-    'Instructional Design',
-    'Content Digitization',
-    'Corporate Training Courses',
+    'creative and digital content solutions company',
+    'custom eLearning development company',
+    '2D and 3D animation and video production',
+    'corporate graphic design and branding',
+    'AI video production services',
+    'gamified learning and interactive experiences',
+    'corporate and NGO learning and communication solutions',
     'Brownsberg',
-    'AI Learning Solutions',
   ],
   authors: [{ name: 'BROWNSBERG' }],
   creator: 'BROWNSBERG',
@@ -28,16 +28,16 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     url: 'https://brownsberg.com',
-    title: 'BROWNSBERG | AI Creative Content & Learning Solutions',
+    title: 'Brownsberg | Creative & Digital Content Solutions Company',
     description:
-      'Cinematic AI video production, high-impact advertising, and scalable instructional design and training courses.',
+      'Creative storytelling, digital learning, animation, video production and innovative content experiences. Creating Experiences. Inspiring Change.',
     siteName: 'BROWNSBERG',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BROWNSBERG | AI Creative Content & Learning Solutions',
+    title: 'Brownsberg | Creative & Digital Content Solutions Company',
     description:
-      'Cinematic AI video production, high-impact advertising, and scalable instructional design and training courses.',
+      'Creative storytelling, digital learning, animation, video production and innovative content experiences. Creating Experiences. Inspiring Change.',
   },
   robots: {
     index: true,

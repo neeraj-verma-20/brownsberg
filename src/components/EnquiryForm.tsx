@@ -145,7 +145,7 @@ export default function EnquiryForm() {
           </div>
           <h3 className="text-2xl font-bold text-white">Enquiry Received</h3>
           <p className="text-neutral-300 max-w-md mx-auto text-sm leading-relaxed">
-            Thank you, {formData.name}. Your details have been submitted to our creative &amp; learning strategists. We will be in touch within 24 hours.
+            Thank you, {formData.name}. Your enquiry has been received by our creative and learning team. We will be in touch to discuss your project.
           </p>
           <button
             type="button"
@@ -313,7 +313,7 @@ export default function EnquiryForm() {
           {/* Message Area */}
           <div>
             <label htmlFor="message" className="block text-xs font-semibold uppercase tracking-wider text-neutral-300 mb-2">
-              Project Brief or Learning Objectives <span className="text-amber-400">*</span>
+              Project Description <span className="text-amber-400">*</span>
             </label>
             <textarea
               id="message"

@@ -14,73 +14,78 @@ interface SolutionItem {
 const SOLUTIONS: SolutionItem[] = [
   {
     icon: Sparkles,
-    tag: 'Digital Learning & eLearning',
+    tag: 'eLearning',
     title: 'Digital Learning & eLearning Solutions',
-    description: 'Learning That Engages. Experiences That Empower.',
+    description:
+      'Learning That Engages. Experiences That Empower. We design and develop digital learning experiences that help organisations build knowledge, strengthen capabilities and support continuous development.',
     features: [
-      'Interactive AI Tutors & Voice Avatars',
-      'Branching Scenario Simulators',
-      'Adaptive Micro‑Learning Paths',
-      'Retention & Skill Checkpoints',
+      'Custom eLearning modules',
+      'Instructional design & storyboarding',
+      'Articulate Storyline & Rise development',
+      'Microlearning, compliance & product training',
     ],
-    metricValue: '94%',
-    metricLabel: 'Learner Engagement Benchmark',
+    metricValue: 'SCORM',
+    metricLabel: 'LMS-compatible packaging for corporates, NGOs, educational institutions and development programmes.',
   },
   {
     icon: Check,
-    tag: 'Animation & Video Production',
+    tag: 'Animation & Video',
     title: 'Animation & Video Production',
-    description: 'Stories That Move People. Visuals That Come Alive.',
+    description:
+      'Stories That Move People. Visuals That Make Ideas Come Alive. We develop visual content that combines strong storytelling with thoughtful creative execution.',
     features: [
-      'Hyper‑Realistic Visual Effects',
-      'Multi‑Variant Creative Testing',
-      'High‑Conversion Hooks',
-      'Photorealistic Product Renderings',
+      '2D animation & motion graphics',
+      '3D animation & visualisation',
+      'Explainer videos, corporate & brand films',
+      'Voiceovers, sound design & subtitling',
     ],
-    metricValue: '4x',
-    metricLabel: 'Faster Content Production',
+    metricValue: '2D & 3D',
+    metricLabel: 'Animation, explainer videos, product demonstrations, awareness films and post-production.',
   },
   {
     icon: FileCode2,
-    tag: 'Creative Design & Graphic',
-    title: 'Creative Design & Graphic Design',
-    description: 'Design That Communicates. Creativity That Connects.',
+    tag: 'Creative Design',
+    title: 'Creative & Graphic Design',
+    description:
+      'Design That Communicates. Creativity That Connects. We create thoughtful visual assets that help organisations express their identity and communicate important messages.',
     features: [
-      'Brand Storytelling',
-      'Graphic Assets for Campaigns',
-      'Responsive Layouts',
-      'Design Systems & Style Guides',
+      'Brand identity & logo design',
+      'Infographics & data visualisation',
+      'Social media creatives',
+      'Posters, banners & campaign materials',
     ],
-    metricValue: '100%',
-    metricLabel: 'Design Consistency',
+    metricValue: 'Branding',
+    metricLabel: 'Visual identity, presentations, publications and internal communication materials.',
   },
   {
     icon: Compass,
-    tag: 'AI‑Powered Creative Solutions',
-    title: 'AI‑Powered Creative Solutions',
-    description: 'Expanding Creative Possibilities with AI.',
+    tag: 'AI Solutions',
+    title: 'AI-Powered Creative Solutions',
+    description:
+      'Expanding Creative Possibilities with AI. We explore the practical application of AI in creative production and learning experiences, combining emerging tools with human creative direction.',
     features: [
-      'AI‑Generated Visual Concepts',
-      'Automated Editing & Post‑Production',
-      'Creative A/B Testing',
-      'Scalable AI Pipelines',
+      'AI-generated videos & avatar presenters',
+      'AI voiceovers & narration',
+      'AI-assisted script & content development',
+      'AI-supported localisation & adaptation',
     ],
-    metricValue: '10x',
-    metricLabel: 'Creative Production Speed',
+    metricValue: 'AI',
+    metricLabel: 'AI videos, avatars, visual storytelling and AI-driven learning content.',
   },
   {
     icon: GraduationCap,
-    tag: 'Gamification & Interactive Experiences',
+    tag: 'Gamification',
     title: 'Gamification & Interactive Experiences',
-    description: 'Turn Participation into Engagement. Turn Learning into Action.',
+    description:
+      'Turn Participation into Engagement. Turn Learning into Action. We create interactive experiences that encourage exploration, decision-making, problem-solving and active participation.',
     features: [
-      'Game‑Based Learning Modules',
-      'Interactive Quizzes & Badges',
-      'Leaderboard & Social Features',
-      'Behavior Change Mechanics',
+      'Game-based & scenario-based learning',
+      'Branching scenarios',
+      'Interactive quizzes & assessments',
+      'Digital simulations & mission-based learning',
     ],
-    metricValue: '200%',
-    metricLabel: 'User Engagement Boost',
+    metricValue: 'Interactive',
+    metricLabel: 'Game-based learning, simulations and interactive storytelling for training and education.',
   },
 ];
 
@@ -95,13 +100,13 @@ export default function Solutions() {
         <div className="max-w-3xl mx-auto text-center mb-16 sm:mb-20">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold uppercase tracking-widest text-amber-400 mb-4">
             <BookOpen className="w-3.5 h-3.5" />
-            <span>Content &amp; Learning</span>
+            <span>Our Service Pillars</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
-            Our Solutions
+            Our Services
           </h2>
           <p className="mt-4 text-base sm:text-lg text-neutral-400 leading-relaxed">
-            Scalable learning solutions engineered to empower your workforce, modernize knowledge assets, and drive measurable behavioral change.
+            We combine creative storytelling, instructional design, visual communication and technology to transform ideas into meaningful experiences.
           </p>
         </div>
 
@@ -159,7 +164,7 @@ export default function Solutions() {
                         href="#contact"
                         className="inline-flex items-center gap-2 text-sm font-semibold text-amber-400 hover:text-amber-300 transition-colors"
                       >
-                        <span>Discuss this solution with our team</span>
+                        <span>Start a conversation about this service</span>
                         <ArrowRight className="w-4 h-4 transform group-hover:translate-x-1 transition-transform" />
                       </a>
                     </div>
@@ -169,14 +174,13 @@ export default function Solutions() {
                   <div className="lg:col-span-4 flex flex-col items-center justify-center p-8 rounded-xl bg-[#090C12] border border-white/5 text-center relative overflow-hidden group-hover:border-amber-500/20 transition-colors">
                     <div className="absolute top-0 right-0 w-32 h-32 bg-amber-500/5 rounded-full blur-2xl pointer-events-none" />
                     <Sparkles className="w-8 h-8 text-amber-400/40 mb-3" />
-                    <div className="text-4xl sm:text-5xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-200 to-amber-400">
+                    <div className="text-3xl sm:text-4xl font-black break-words text-transparent bg-clip-text bg-gradient-to-r from-white via-amber-200 to-amber-400">
                       {solution.metricValue}
                     </div>
                     <p className="mt-2 text-sm text-neutral-400 font-medium max-w-[200px]">
                       {solution.metricLabel}
-                    </p>
-                    <div className="mt-6 w-full py-2.5 px-4 rounded-lg bg-white/5 text-xs text-neutral-300 font-mono text-center border border-white/5">
-                      Enterprise Ready &bull; Scalable
+                    </p>                    <div className="mt-6 w-full py-2.5 px-4 rounded-lg bg-white/5 text-xs text-neutral-300 font-mono text-center border border-white/5">
+                      End-to-End &bull; Concept to Delivery
                     </div>
                   </div>
                 </div>

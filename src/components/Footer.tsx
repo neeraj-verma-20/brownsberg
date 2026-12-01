@@ -5,19 +5,18 @@ import { Sparkles, ArrowUp } from 'lucide-react';
 
 const FOOTER_NAV = [
   { label: 'Home', href: '#hero' },
-  { label: 'What We Do', href: '#what-we-do' },
-  { label: 'Solutions', href: '#solutions' },
-  { label: 'About', href: '#about' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Who We Work With', href: '#what-we-do' },
+  { label: 'Our Services', href: '#solutions' },
+  { label: 'About Us', href: '#about' },
+  { label: 'Contact Us', href: '#contact' },
 ];
 
 const OFFERINGS = [
-  'Telling Stories with AI',
-  'Ads with AI',
-  'Learning with AI',
-  'Instructional Design & Strategy',
-  'Content Digitization',
-  'Enterprise Training Courses',
+  'Digital Learning & eLearning',
+  'Animation & Video Production',
+  'Creative & Graphic Design',
+  'AI-Powered Creative Solutions',
+  'Gamification & Interactive Experiences',
 ];
 
 export default function Footer() {
@@ -57,7 +56,7 @@ export default function Footer() {
               </span>
             </a>
             <p className="text-neutral-400 text-sm leading-relaxed max-w-sm">
-              AI-powered creative content and learning company. Telling Stories, producing high-impact ads, and architecting modern workforce learning with generative intelligence.
+              A creative and digital content solutions company partnering with organisations to educate, engage and inspire. Creating Experiences. Inspiring Change.
             </p>
 
             {/* Social Links with crisp authentic SVGs *\/}
@@ -161,7 +160,7 @@ export default function Footer() {
         {/* Bottom Bar: Copyright & Back to Top */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
           <p>
-            &copy; {new Date().getFullYear()} BROWNSBERG Inc. All rights reserved. Built for speed, impact, and next-gen intelligence.
+            &copy; {new Date().getFullYear()} Brownsberg. All Rights Reserved. Creating Experiences. Inspiring Change.
           </p>
 
           <div className="flex items-center gap-6">
@@ -169,7 +168,10 @@ export default function Footer() {
               Privacy Policy
             </span>
             <span className="hover:text-neutral-400 transition-colors cursor-pointer">
-              Terms of Service
+              Terms &amp; Conditions
+            </span>
+            <span className="hover:text-neutral-400 transition-colors cursor-pointer">
+              Cookie Policy
             </span>
             <button
               type="button"
