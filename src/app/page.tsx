@@ -4,6 +4,7 @@ import Hero from '@/components/Hero';
 import WhatWeDo from '@/components/WhatWeDo';
 import Solutions from '@/components/Solutions';
 import About from '@/components/About';
+import StatsCounter from '@/components/StatsCounter';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 
@@ -26,7 +27,10 @@ export default function HomePage() {
         {/* 5. About (Brand Philosophy & Value Pillars) */}
         <About />
 
-        {/* 6. Contact & Google Forms Integrated Enquiry */}
+        {/* 6. Animated Statistics (Happy Clients, Years of Experience, Courses Created) */}
+        <StatsCounter />
+
+        {/* 7. Contact & Google Forms Integrated Enquiry */}
         <Contact />
       </main>
 
