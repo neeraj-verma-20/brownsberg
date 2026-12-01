@@ -58,10 +58,18 @@ export default function Contact() {
                     <Clock className="w-5 h-5" />
                   </div>
                   <div>
-                    <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block">Turnaround Time</span>
-                    <span className="text-sm sm:text-base font-medium text-white">
-                      First response within 24 business hours
+                    <span className="text-xs uppercase tracking-wider text-neutral-500 font-semibold block">
+                      Instagram
                     </span>
+
+                    <a
+                      href="https://www.instagram.com/yourusername/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm sm:text-base font-medium text-white hover:text-pink-500 transition-colors"
+                    >
+                      @brownsberg
+                    </a>
                   </div>
                 </div>
               </div>

@@ -357,11 +357,11 @@ export default function EnquiryForm() {
           </button>
 
           {/* Configuration Note */}
-          <p className="text-center text-[11px] text-neutral-500">
+          {/* <p className="text-center text-[11px] text-neutral-500">
             {GOOGLE_FORMS_CONFIG.isConfigured
               ? 'Connected to live Google Forms endpoint'
               : 'Google Forms integration ready • Configurable in src/config/google-forms.ts'}
-          </p>
+          </p> */}
         </form>
       )}
     </div>
