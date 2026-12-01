@@ -1,5 +1,5 @@
 import React from 'react';
-import { Film, Zap, Brain, ArrowUpRight, CheckCircle2, Sparkles } from 'lucide-react';
+import { Film, Zap, Brain, Palette, ArrowUpRight, CheckCircle2, Sparkles } from 'lucide-react';
 
 interface ServiceItem {
   icon: React.ElementType;
@@ -57,6 +57,21 @@ const SERVICES: ServiceItem[] = [
     gradient: 'from-amber-600/20 via-amber-600/5 to-transparent',
     glowClass: 'group-hover:border-amber-600/40',
   },
+  {
+    icon: Palette,
+    badge: 'Creative Design',
+    title: 'Design with AI',
+    description:
+      'Fuse strategic brand thinking with AI-accelerated design execution. From scalable visual identity systems to campaign-ready assets, we craft cohesive creative that communicates with clarity and converts with purpose.',
+    deliverables: [
+      'Brand Identity & Visual System Design',
+      'AI-Generated Concept Art & Moodboards',
+      'Campaign Assets Across Print & Digital',
+      'Design Systems, Style Guides & Templates',
+    ],
+    gradient: 'from-amber-500/20 via-amber-500/5 to-transparent',
+    glowClass: 'group-hover:border-amber-500/40',
+  },
 ];
 
 export default function WhatWeDo() {
@@ -80,8 +95,8 @@ export default function WhatWeDo() {
           </p>
         </div>
 
-        {/* 3 Service Blocks Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        {/* 4 Service Blocks Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {SERVICES.map((service, index) => {
             const Icon = service.icon;
             return (
@@ -101,7 +116,7 @@ export default function WhatWeDo() {
                       <Icon className="w-7 h-7" />
                     </div>
                     <span className="text-3xl font-mono font-bold text-neutral-700 group-hover:text-amber-500/50 transition-colors">
-                      0{index + 1}
+                      {String(index + 1).padStart(2, '0')}
                     </span>
                   </div>
 
