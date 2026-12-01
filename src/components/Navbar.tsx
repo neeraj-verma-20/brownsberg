@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { Menu, X, Sparkles, ArrowRight } from 'lucide-react';
+import Image from 'next/image';
+import { Menu, X, ArrowRight } from 'lucide-react';
 
 const NAV_ITEMS = [
   { label: 'Home', href: '#hero' },
@@ -59,19 +60,17 @@ export default function Navbar() {
           <Link
             href="#hero"
             onClick={(e) => handleNavClick(e, '#hero')}
-            className="flex items-center gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-lg p-1"
+            className="flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-lg"
+            aria-label="Brownsberg – go to top"
           >
-            <div className="relative flex items-center justify-center w-9 h-9 rounded-xl bg-gradient-to-br from-amber-400 via-amber-500 to-amber-600 shadow-md shadow-amber-500/20 group-hover:scale-105 transition-transform duration-200">
-              <Sparkles className="w-5 h-5 text-black" />
-            </div>
-            <div className="flex flex-col">
-              <span className="font-extrabold tracking-wider text-xl sm:text-2xl text-white font-sans uppercase">
-                BROWNS<span className="text-amber-400">BERG</span>
-              </span>
-              <span className="text-[10px] uppercase tracking-widest text-neutral-400 -mt-1 font-medium">
-                AI Content & Learning
-              </span>
-            </div>
+            <Image
+              src="/images/brownsberg logo.png"
+              alt="Brownsberg"
+              width={160}
+              height={107}
+              priority
+              className="rounded-lg object-contain w-[120px] h-auto sm:w-[140px] lg:w-[160px]"
+            />
           </Link>
 
           {/* Desktop Navigation Links */}
