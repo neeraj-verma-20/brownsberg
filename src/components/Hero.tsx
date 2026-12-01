@@ -47,6 +47,9 @@ export default function Hero() {
           Brownsberg engineers cinematic AI-driven videos, high-impact commercial campaigns, and bespoke digital training solutions designed to captivate audiences and elevate organizational intelligence.
         </p>
 
+        {/* Two-Product Client Video Showcase */}
+        <HeroProductShowcase />
+
         {/* Dual CTA Buttons */}
         <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
           <button
@@ -67,9 +70,6 @@ export default function Hero() {
             <span>Let&apos;s Talk</span>
           </button>
         </div>
-
-        {/* Two-Product Client Video Showcase */}
-        <HeroProductShowcase />
 
         {/* Proof / Value Metrics Bar */}
         <div className="mt-16 sm:mt-20 grid grid-cols-2 sm:grid-cols-3 gap-6 sm:gap-8 pt-8 border-t border-white/10 w-full max-w-4xl">
