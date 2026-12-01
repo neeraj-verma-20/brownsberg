@@ -37,9 +37,12 @@ export default function Footer() {
 
   return (
     <footer className="relative bg-[#060709] border-t border-white/10 text-neutral-400 text-sm overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        {/* ============================================================
+            UPPER FOOTER — commented out, preserved for future restoration
+            ============================================================
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12 border-b border-white/5">
-          {/* Col 1: Brand Info */}
+          {/* Col 1: Brand Info *\/}
           <div className="lg:col-span-5 space-y-4">
             <a
               href="#hero"
@@ -57,9 +60,9 @@ export default function Footer() {
               AI-powered creative content and learning company. Telling Stories, producing high-impact ads, and architecting modern workforce learning with generative intelligence.
             </p>
 
-            {/* Social Links with crisp authentic SVGs */}
+            {/* Social Links with crisp authentic SVGs *\/}
             <div className="flex items-center gap-3 pt-2">
-              {/* LinkedIn */}
+              {/* LinkedIn *\/}
               <a
                 href="https://linkedin.com"
                 target="_blank"
@@ -72,7 +75,7 @@ export default function Footer() {
                 </svg>
               </a>
 
-              {/* X (formerly Twitter) */}
+              {/* X (formerly Twitter) *\/}
               <a
                 href="https://x.com"
                 target="_blank"
@@ -85,7 +88,7 @@ export default function Footer() {
                 </svg>
               </a>
 
-              {/* YouTube */}
+              {/* YouTube *\/}
               <a
                 href="https://youtube.com"
                 target="_blank"
@@ -98,7 +101,7 @@ export default function Footer() {
                 </svg>
               </a>
 
-              {/* Instagram */}
+              {/* Instagram *\/}
               <a
                 href="https://instagram.com"
                 target="_blank"
@@ -113,7 +116,7 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Col 2: Navigation Links */}
+          {/* Col 2: Navigation Links *\/}
           <div className="lg:col-span-3 space-y-3">
             <p className="text-xs font-semibold uppercase tracking-widest text-white">
               Navigation
@@ -133,7 +136,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Col 3: Offerings / Solutions */}
+          {/* Col 3: Offerings / Solutions *\/}
           <div className="lg:col-span-4 space-y-3">
             <p className="text-xs font-semibold uppercase tracking-widest text-white">
               Offerings &amp; Solutions
@@ -153,9 +156,10 @@ export default function Footer() {
             </ul>
           </div>
         </div>
+        ============================================================ */}
 
         {/* Bottom Bar: Copyright & Back to Top */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-neutral-500">
           <p>
             &copy; {new Date().getFullYear()} BROWNSBERG Inc. All rights reserved. Built for speed, impact, and next-gen intelligence.
           </p>
