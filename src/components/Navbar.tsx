@@ -60,16 +60,16 @@ export default function Navbar() {
           <Link
             href="#hero"
             onClick={(e) => handleNavClick(e, '#hero')}
-            className="flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-lg"
+            className="flex items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-500 rounded-lg bg-[#FFF8ED] px-2 py-0.5 shadow-sm"
             aria-label="Brownsberg – go to top"
           >
             <Image
               src="/images/brownsberg logo.png"
               alt="Brownsberg"
-              width={160}
-              height={107}
+              width={210}
+              height={37}
               priority
-              className="rounded-lg object-contain w-[120px] h-auto sm:w-[140px] lg:w-[160px]"
+              className="object-contain w-[150px] h-auto md:w-[210px]"
             />
           </Link>
 
